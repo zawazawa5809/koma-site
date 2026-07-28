@@ -12,11 +12,11 @@ HTML, so `git push` is the whole deploy step.
 | `privacy.html` | Privacy policy. **App Store Connect requires this URL** to create the app record. English first, Japanese below, one page so a single URL serves both. |
 | `index.html` | Placeholder landing page. The fuller marketing copy drafted in the app repo's `docs/lp-copy.md` is meant to grow into this. |
 
-## Before publishing
+## Contact address
 
-`CONTACT_EMAIL_PLACEHOLDER` appears twice in `privacy.html` and must be
-replaced with a real address. Whatever goes there becomes public, so it is a
-deliberate choice between a personal address and a dedicated one.
+`kakizsawa5809+koma@gmail.com` (Gmail plus-addressing, so it
+filters into its own label). Note this does not conceal the base address —
+stripping the tag reveals it — it is chosen for routing, not concealment.
 
 ## Setup (one time)
 

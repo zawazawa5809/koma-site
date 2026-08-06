@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sample Files — Koma</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 6rem;
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+          "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color: #1c1c1e; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #161618; }
+    a { color: #7ab8ff; }
+    hr { border-color: #333; }
+    .lede { color: #a0a0a5; }
+    .dl { border-color: #333; }
+  }
+  h1 { font-size: 1.75rem; line-height: 1.3; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2.5rem 0 .5rem; }
+  .lede { color: #6b6b70; margin: 0 0 2rem; font-size: .9rem; }
+  ul, ol { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  .dl { border: 1px solid #e2e2e4; border-radius: 10px; padding: 1rem 1.25rem; margin: 1rem 0; }
+  .dl p { margin: .35rem 0 0; font-size: .9rem; color: #6b6b70; }
+  @media (prefers-color-scheme: dark) { .dl p { color: #a0a0a5; } }
+  hr { border: 0; border-top: 1px solid #e2e2e4; margin: 4rem 0 3rem; }
+  footer { margin-top: 4rem; font-size: .85rem; }
+  kbd {
+    font: inherit; font-size: .85em; border: 1px solid currentColor;
+    border-radius: 4px; padding: 0 .3em; opacity: .8;
+  }
+</style>
+</head>
+<body>
+
+<h1>Koma — Sample Files</h1>
+<p class="lede">Test material for App Review and for anyone who wants to try
+Koma before pointing it at their own library.</p>
+
+<p>Koma is a viewer only: it does not ship with, include, or link to any
+commercial comic or manga content, so a fresh install starts with an empty
+bookshelf until you point it at files you already have. The archives below
+exist so the reader can be exercised without any such files on hand.</p>
+
+<h2>Downloads</h2>
+
+<div class="dl">
+  <strong><a href="./samples/koma-sample-library.zip">koma-sample-library.zip</a></strong>
+  (27&nbsp;MB)
+  <p>A full demo bookshelf: 19 books, of which 14 are grouped into 5 series
+  sub-folders. Use this to review the bookshelf, series grouping, search,
+  sorting and reading-progress features.</p>
+</div>
+
+<div class="dl">
+  <strong><a href="./samples/koma-sample-book.cbz">koma-sample-book.cbz</a></strong>
+  (1.3&nbsp;MB)
+  <p>A single 15-page book, if you only want to open one file and read it.</p>
+</div>
+
+<h2>How to use them</h2>
+<ol>
+  <li>Download and unzip <code>koma-sample-library.zip</code>. It expands to a
+  folder named <code>koma-sample-library</code>.</li>
+  <li>Launch Koma. The bookshelf is empty on first launch.</li>
+  <li>Click <strong>+ Add Folder</strong> and select the
+  <code>koma-sample-library</code> folder. Koma scans it and the 19 books
+  appear on the shelf; the 5 sub-folders appear as series you can click into.</li>
+  <li>Click any cover to open the reader. Turn pages with the arrow keys,
+  <kbd>Space</kbd>, or the on-screen controls; press <kbd>?</kbd> for the full
+  list of keyboard shortcuts, and <kbd>Esc</kbd> to return to the shelf.</li>
+</ol>
+<p>Alternatively, <strong>Open File</strong> in the app opens a single archive
+directly — use <code>koma-sample-book.cbz</code> for that path.</p>
+
+<h2>What is in these files</h2>
+<p>Every page is placeholder artwork generated programmatically for testing:
+flat-colour covers and blank panel layouts with a few lines of filler dialogue.
+The titles and author names are invented. There is no third-party, licensed, or
+copyrighted material of any kind in these archives, and no depiction of real
+people. They are provided for free use in testing Koma.</p>
+
+<p>The samples are packaged as <code>.cbz</code> (a ZIP archive of page
+images), which is the most common comic archive format. Koma also reads
+<code>.cbr</code>, <code>.zip</code>, <code>.rar</code>, and manga-formatted
+<code>.epub</code> files; the reader behaves identically across all of them.</p>
+
+<hr>
+
+<footer>
+  <p>This page and its files are kept online permanently as the reference
+  sample location for Koma.</p>
+  <p><a href="./">Koma</a> · <a href="./privacy.html">Privacy Policy</a> ·
+  <a href="mailto:kakizsawa5809+koma@gmail.com">kakizsawa5809+koma@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
